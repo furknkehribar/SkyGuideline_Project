@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.about">SkyGuideline — About</title>
+  <meta name="description" content="SkyGuideline streetwear: minimal, oversized, monochrome.">
+  <!-- Favicon: navbar ile aynı SVG logo ikonu -->
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- Kayıtlı temayı ve dili sayfa BOYANMADAN önce uygula (renk sıçraması / flash olmaz). Varsayılan: light + en -->
+  <script>(function(){var d=document.documentElement;try{d.dataset.theme=localStorage.getItem("sg_theme")||"light";d.lang=localStorage.getItem("sg_lang")||"en";}catch(e){d.dataset.theme="light";}})();</script>
+</head>
+<body data-page="about">
+<div id="site-header"></div>
+<main>
+  <section class="about-hero"><p class="label" data-i18n="about.kicker">About us</p><h1 class="display" data-i18n-html="about.h1">Less<br>Noise</h1></section>
+  <section class="about-cols">
+    <div><p data-i18n="about.p1">SkyGuideline started in Izmir with one rule: if a piece does not earn its place in a wardrobe, it does not get made.</p>
+      <p data-i18n="about.p2">We cut oversized and boxy, in heavyweight cotton and technical nylon, in black, white and anthracite. The silhouettes do the talking.</p></div>
+    <div><p data-i18n="about.p3">Every drop is small. Every fabric is tested for weight, hand-feel and wash. We keep the labels quiet and the cuts sharp.</p>
+      <p data-i18n="about.p4">Wear it loose, layer it dark, keep it for years.</p></div>
+  </section>
+  <section class="statement" data-i18n="about.statement">No logos to shout. Only shape, weight and shadow.</section>
+  <section class="contact" id="contact">
+    <div><h2 class="display" style="font-size:clamp(2.5rem,7vw,6rem)" data-i18n="contact.title">Contact</h2>
+      <p class="label" style="margin-top:16px" data-i18n-html="contact.info">info@skyguideline.com<br>Izmir, Türkiye</p></div>
+    <form id="contact-form" novalidate>
+      <div class="notice" id="contact-success" role="status" data-i18n="form.success" hidden>Message sent. We will reply within two working days.</div>
+      <div class="field"><label class="label" for="name" data-i18n="form.name">Name</label><input class="input" id="name" name="name" autocomplete="name"><span class="field__error"></span></div>
+      <div class="field"><label class="label" for="email" data-i18n="form.email">Email</label><input class="input" id="email" name="email" type="email" autocomplete="email"><span class="field__error"></span></div>
+      <div class="field"><label class="label" for="message" data-i18n="form.message">Message</label><textarea class="input" id="message" name="message" rows="5"></textarea><span class="field__error"></span></div>
+      <button class="btn" type="submit" data-i18n="form.send">Send message</button>
+    </form>
+  </section>
+</main>
+<div id="site-footer"></div>
+<!-- Script sırası önemli: veri -> çeviri -> kur API -> kullanıcı -> uygulama -->
+<script src="./js/products.js"></script>
+<script src="./js/i18n.js"></script>
+<script src="./js/api.js"></script>
+<script src="./js/auth.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.home">SkyGuideline — Home</title>
+  <meta name="description" content="SkyGuideline streetwear: minimal, oversized, monochrome.">
+  <!-- Favicon: navbar ile aynı SVG logo ikonu -->
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- Kayıtlı temayı ve dili sayfa BOYANMADAN önce uygula (renk sıçraması / flash olmaz). Varsayılan: light + en -->
+  <script>(function(){var d=document.documentElement;try{d.dataset.theme=localStorage.getItem("sg_theme")||"light";d.lang=localStorage.getItem("sg_lang")||"en";}catch(e){d.dataset.theme="light";}})();</script>
+</head>
+<body data-page="home">
+<div id="site-header"></div>
+<main>
+  <!-- Hero: tam ekran editorial görsel + büyük tipografi + CTA -->
+  <section class="hero">
+    <img class="hero__img" src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1800&q=80" alt="">
+    <div class="hero__content">
+      <p class="label" data-i18n="hero.kicker">New Season // Drop 04</p>
+      <p class="label" id="welcome-msg" hidden></p>
+      <h1 class="hero__title display" aria-label="Drop 04"><span>Drop</span><span>04</span></h1>
+      <div class="hero__row">
+        <p class="hero__copy" data-i18n="hero.copy">Heavyweight cotton, wide cuts, no logos you can read from across the street.</p>
+        <a class="btn" href="./shop.html" data-i18n="hero.cta">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <header class="section-head"><h2 data-i18n="featured.title">Featured</h2><a class="label" href="./shop.html" data-i18n="featured.all">View all</a></header>
+    <div class="grid grid--products" id="featured-grid"></div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <header class="section-head"><h2 data-i18n="lookbook.title">Lookbook</h2><span class="label" data-i18n="lookbook.meta">Collection 04 / Concrete Hours</span></header>
+    <div class="lookbook__grid">
+      <figure class="lb lb--a"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80" alt="Model in oversized black hoodie" data-i18n-alt="lb.alt1" loading="lazy"><figcaption class="label" data-i18n="lb.1">Heavy Hoodie, Cargo</figcaption></figure>
+      <figure class="lb lb--b"><img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80" alt="Bomber jacket" data-i18n-alt="lb.alt2" loading="lazy"><figcaption class="label" data-i18n="lb.2">Matte Bomber</figcaption></figure>
+      <figure class="lb lb--c"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80" alt="Boxy tee" data-i18n-alt="lb.alt3" loading="lazy"><figcaption class="label" data-i18n="lb.3">Boxy Tee</figcaption></figure>
+      <figure class="lb lb--d"><img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1400&q=80" alt="Clothing rail" data-i18n-alt="lb.alt4" loading="lazy"><figcaption class="label" data-i18n="lb.4">Studio, Izmir</figcaption></figure>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<!-- Script sırası önemli: veri -> çeviri -> kur API -> kullanıcı -> uygulama -->
+<script src="./js/products.js"></script>
+<script src="./js/i18n.js"></script>
+<script src="./js/api.js"></script>
+<script src="./js/auth.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>

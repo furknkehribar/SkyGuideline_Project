@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- SkyGuideline ikonu: siyah kare + asit yeşili yukarı ok (rehber çizgisi) + beyaz taban çizgisi -->
+  <style>
+    rect.frame { stroke: none; }
+    @media (prefers-color-scheme: dark) { rect.frame { stroke: #ffffff; stroke-width: 1.5; } }
+  </style>
+  <rect class="frame" x=".75" y=".75" width="30.5" height="30.5" fill="#000"/>
+  <path d="M6 25 L16 6 L26 25 L20.5 25 L16 16.5 L11.5 25 Z" fill="#c8ff00"/>
+  <rect x="6" y="27" width="20" height="2" fill="#fff"/>
+</svg>

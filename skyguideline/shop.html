@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="title.shop">SkyGuideline — Shop</title>
+  <meta name="description" content="SkyGuideline streetwear: minimal, oversized, monochrome.">
+  <!-- Favicon: navbar ile aynı SVG logo ikonu -->
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- Kayıtlı temayı ve dili sayfa BOYANMADAN önce uygula (renk sıçraması / flash olmaz). Varsayılan: light + en -->
+  <script>(function(){var d=document.documentElement;try{d.dataset.theme=localStorage.getItem("sg_theme")||"light";d.lang=localStorage.getItem("sg_lang")||"en";}catch(e){d.dataset.theme="light";}})();</script>
+</head>
+<body data-page="shop">
+<div id="site-header"></div>
+<main>
+  <h1 class="page-title display" data-i18n="shop.heading">Shop</h1>
+  <section class="toolbar" aria-label="Filters" data-i18n-aria="shop.filters">
+    <div class="toolbar__top">
+      <input class="input" id="search" type="search" placeholder="Search products" data-i18n-placeholder="search.placeholder" aria-label="Search products" data-i18n-aria="search.aria">
+      <select class="select" id="sort" aria-label="Sort by" data-i18n-aria="sort.aria">
+        <option value="default" data-i18n="sort.default">Sort: Featured</option>
+        <option value="asc" data-i18n="sort.asc">Price: Low to High</option>
+        <option value="desc" data-i18n="sort.desc">Price: High to Low</option>
+      </select>
+    </div>
+    <div class="cats" id="cats">
+      <button class="chip is-active" data-cat="All" data-i18n="filter.all">All</button>
+      <button class="chip" data-cat="Hoodies" data-i18n="cat.Hoodies">Hoodies</button>
+      <button class="chip" data-cat="T-Shirts" data-i18n="cat.T-Shirts">T-Shirts</button>
+      <button class="chip" data-cat="Pants" data-i18n="cat.Pants">Pants</button>
+      <button class="chip" data-cat="Outerwear" data-i18n="cat.Outerwear">Outerwear</button>
+      <button class="chip" data-cat="Accessories" data-i18n="cat.Accessories">Accessories</button>
+      <button class="chip" id="wish-only" data-i18n="filter.saved">♥ Saved only</button>
+    </div>
+    <div class="range">
+      <label for="price-range" data-i18n="range.label">Max price</label>
+      <input type="range" id="price-range" min="0" max="4000" step="50" value="4000">
+      <strong id="range-label" data-try="4000"></strong>
+      <span class="label" id="result-count" style="margin-left:auto"></span>
+    </div>
+  </section>
+  <section class="shop-body"><div class="grid grid--products" id="shop-grid"></div></section>
+</main>
+<div id="site-footer"></div>
+<!-- Script sırası önemli: veri -> çeviri -> kur API -> kullanıcı -> uygulama -->
+<script src="./js/products.js"></script>
+<script src="./js/i18n.js"></script>
+<script src="./js/api.js"></script>
+<script src="./js/auth.js"></script>
+<script src="./js/app.js"></script>
+</body>
+</html>
