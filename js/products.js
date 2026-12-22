@@ -9,9 +9,6 @@
    dilersen "images" alanına kendi linkini yazabilirsin.
    ========================================================= */
 
-// Unsplash linkini tek yerden üreten yardımcı fonksiyon
-const U = (id) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=900&q=80`;
-
 const PRODUCTS = [
   { id: 1,  name: "Heavy Oversize Hoodie", category: "Hoodies", price: 2490, rating: 4.8, reviews: 126, tag: "Drop 04",
     images: ["./img/1.1.jpg", "./img/1.2.jpg", "./img/1.3.jpg", "./img/1.4.jpg", "./img/1.5.jpg"],
