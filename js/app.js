@@ -124,7 +124,6 @@ const Theme = {
   }
 };
 
-// Logo: siyah kare + asit yeşili yukarı ok (rehber çizgisi) + beyaz taban çizgisi
 const LOGO_ICON = `<svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
   <rect x=".75" y=".75" width="30.5" height="30.5" fill="#000" stroke="var(--logo-line)" stroke-width="1.5"/>
   <path d="M6 25 L16 6 L26 25 L20.5 25 L16 16.5 L11.5 25 Z" fill="#c8ff00"/>
