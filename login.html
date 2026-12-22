@@ -43,16 +43,16 @@
     <div class="notice" id="auth-status" role="alert" hidden></div>
 
     <form id="login-form" novalidate>
-      <div class="field"><label class="label" for="l-email" data-i18n="form.email">Email</label><input class="input" id="l-email" name="email" type="email" autocomplete="email"><span class="field__error"></span></div>
-      <div class="field"><label class="label" for="l-pass" data-i18n="form.password">Password</label><input class="input" id="l-pass" name="password" type="password" autocomplete="current-password"><span class="field__error"></span></div>
+      <div class="field"><label class="label" for="l-email" data-i18n="form.email">Email</label><input class="input" id="l-email" name="email" type="email" required autocomplete="email"><span class="field__error"></span></div>
+      <div class="field"><label class="label" for="l-pass" data-i18n="form.password">Password</label><input class="input" id="l-pass" name="password" type="password" required minlength="6" autocomplete="current-password"><span class="field__error"></span></div>
       <button class="btn btn--block" type="submit" data-i18n="btn.login">Log in</button>
     </form>
 
     <form id="register-form" novalidate hidden>
-      <div class="field"><label class="label" for="r-name" data-i18n="form.name">Name</label><input class="input" id="r-name" name="name" autocomplete="name"><span class="field__error"></span></div>
-      <div class="field"><label class="label" for="r-email" data-i18n="form.email">Email</label><input class="input" id="r-email" name="email" type="email" autocomplete="email"><span class="field__error"></span></div>
-      <div class="field"><label class="label" for="r-pass" data-i18n="form.password">Password</label><input class="input" id="r-pass" name="password" type="password" autocomplete="new-password"><span class="field__error"></span></div>
-      <div class="field"><label class="label" for="r-conf" data-i18n="form.confirm">Confirm password</label><input class="input" id="r-conf" name="confirm" type="password" autocomplete="new-password"><span class="field__error"></span></div>
+      <div class="field"><label class="label" for="r-name" data-i18n="form.name">Name</label><input class="input" id="r-name" name="name" type="text" required minlength="2" autocomplete="name"><span class="field__error"></span></div>
+      <div class="field"><label class="label" for="r-email" data-i18n="form.email">Email</label><input class="input" id="r-email" name="email" type="email" required autocomplete="email"><span class="field__error"></span></div>
+      <div class="field"><label class="label" for="r-pass" data-i18n="form.password">Password</label><input class="input" id="r-pass" name="password" type="password" required minlength="6" autocomplete="new-password"><span class="field__error"></span></div>
+      <div class="field"><label class="label" for="r-conf" data-i18n="form.confirm">Confirm password</label><input class="input" id="r-conf" name="confirm" type="password" required minlength="6" autocomplete="new-password"><span class="field__error"></span></div>
       <button class="btn btn--block" type="submit" data-i18n="btn.register">Create account</button>
     </form>
 
