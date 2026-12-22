@@ -19,13 +19,14 @@ const Auth = (() => {
      Firebase Console → Authentication → Settings → Authorized domains
      → "Add domain" → kullaniciadi.github.io  (repo adı OLMADAN yaz).
      Ayrıca Authentication → Sign-in method → Google'ı "Enable" yap. */
-  const firebaseConfig = {
-    apiKey: "YOUR_API_KEY",
-    authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-    projectId: "YOUR_PROJECT_ID",
-    storageBucket: "YOUR_PROJECT_ID.appspot.com",
-    messagingSenderId: "YOUR_SENDER_ID",
-    appId: "YOUR_APP_ID"
+const firebaseConfig = {
+    apiKey: "AIzaSyDPt7TXyK05T-jNHOANk0oYKbRMCv841As",
+    authDomain: "skyguideline-1e50e.firebaseapp.com",
+    projectId: "skyguideline-1e50e",
+    storageBucket: "skyguideline-1e50e.firebasestorage.app",
+    messagingSenderId: "596320376174",
+    appId: "1:596320376174:web:a268493fcb2c7d73ee9d7f",
+    measurementId: "G-GGV7DNEBT3"
   };
 
   // Çevrilebilir hata: mesaj aktif dilde, ama key/vars saklanır (arayüz dil değişince yeniden çevirebilsin)
