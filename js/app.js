@@ -263,7 +263,7 @@ const Pages = {
     function render() {
       // Arama hem ürün adında hem aktif dildeki kategori adında yapılır
       let list = PRODUCTS.filter(p =>
-        p.name.toLowerCase().includes(state.q) &&
+        (p.name + " " + catName(p.category)).toLocaleLowerCase(I18n.lang()).includes(state.q) &&
         (state.cat === "All" || p.category === state.cat) &&
         p.price <= state.max &&
         (!state.wish || Wishlist.has(p.id)));
@@ -282,7 +282,7 @@ const Pages = {
     }
     Page.render = render;
 
-    $("#search").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); render(); });
+    $("#search").addEventListener("input", e => { state.q = e.target.value.trim().toLocaleLowerCase(I18n.lang()); render(); });
     $("#sort").addEventListener("change", e => { state.sort = e.target.value; render(); });
     slider.addEventListener("input", e => { state.max = Number(e.target.value); render(); });
     $("#wish-only").addEventListener("click", () => { state.wish = !state.wish; render(); });

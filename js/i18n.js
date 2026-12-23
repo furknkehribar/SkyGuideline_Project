@@ -35,8 +35,8 @@ const I18n = (() => {
       // Ana sayfa
       "hero.kicker": "New Season // Drop 04", "hero.copy": "Heavyweight cotton, wide cuts, no logos you can read from across the street.", "hero.cta": "Shop Now",
       "featured.title": "Featured", "featured.all": "View all", "lookbook.title": "Lookbook", "lookbook.meta": "Collection 04 / Concrete Hours",
-      "lb.1": "Heavy Hoodie, Cargo", "lb.2": "Matte Bomber", "lb.3": "Boxy Tee", "lb.4": "Studio, Izmir",
-      "lb.alt1": "Model in oversized black hoodie", "lb.alt2": "Bomber jacket", "lb.alt3": "Boxy tee", "lb.alt4": "Clothing rail",
+      "lb.1": "Spider Hoodie", "lb.2": "Long Sleeve", "lb.3": "Wide Trousers", "lb.4": "Blue Check Scarf",
+      "lb.alt1": "Model in a red spider hoodie", "lb.alt2": "Model in an off-white long sleeve", "lb.alt3": "Model in black wide trousers", "lb.alt4": "Blue and black scarf",
       // Mağaza
       "shop.heading": "Shop", "shop.filters": "Filters", "search.placeholder": "Search products", "search.aria": "Search products",
       "sort.aria": "Sort by", "sort.default": "Sort: Featured", "sort.asc": "Price: Low to High", "sort.desc": "Price: High to Low",
@@ -108,8 +108,8 @@ const I18n = (() => {
       "title.cart": "SkyGuideline — Sepet", "title.about": "SkyGuideline — Hakkımızda", "title.login": "SkyGuideline — Hesap",
       "hero.kicker": "Yeni Sezon // Drop 04", "hero.copy": "Ağır gramajlı pamuk, geniş kesimler, karşı kaldırımdan okunan logolar yok.", "hero.cta": "Alışverişe Başla",
       "featured.title": "Öne Çıkanlar", "featured.all": "Tümünü gör", "lookbook.title": "Lookbook", "lookbook.meta": "Koleksiyon 04 / Concrete Hours",
-      "lb.1": "Ağır Hoodie, Cargo", "lb.2": "Mat Bomber", "lb.3": "Boxy Tişört", "lb.4": "Stüdyo, İzmir",
-      "lb.alt1": "Oversize siyah hoodie giyen model", "lb.alt2": "Bomber ceket", "lb.alt3": "Boxy tişört", "lb.alt4": "Giysi askılığı",
+      "lb.1": "Örümcek Hoodie", "lb.2": "Uzun Kollu", "lb.3": "Geniş Pantolon", "lb.4": "Mavi Atkı",
+      "lb.alt1": "Kırmızı örümcekli hoodie giyen model", "lb.alt2": "Kırık beyaz uzun kollu giyen model", "lb.alt3": "Siyah geniş pantolon giyen model", "lb.alt4": "Mavi-siyah atkı",
       "shop.heading": "Mağaza", "shop.filters": "Filtreler", "search.placeholder": "Ürün ara", "search.aria": "Ürün ara",
       "sort.aria": "Sırala", "sort.default": "Sırala: Öne Çıkanlar", "sort.asc": "Fiyat: Artan", "sort.desc": "Fiyat: Azalan",
       "filter.saved": "♥ Sadece favoriler", "range.label": "Maks. fiyat", "result.one": "{n} ürün", "result.many": "{n} ürün",

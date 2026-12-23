@@ -76,9 +76,9 @@ main { min-height: 60vh; }
 /* ---------- 4) Header / Navbar ---------- */
 .header { position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: 1px solid var(--fg); }
 .header__inner { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 24px; padding: 12px var(--pad); }
-/* Logo = SVG ikon + wordmark. Metin currentColor kullanır, bu yüzden her temada okunur */
+/* Logo = görsel ikon + wordmark. Metin currentColor kullanır, bu yüzden her temada okunur */
 .logo { display: inline-flex; align-items: center; gap: .55rem; font-size: 1.5rem; font-weight: 800; font-stretch: 75%; line-height: 1; letter-spacing: -.01em; }
-.logo__icon { width: 1.5em; height: 1.5em; flex: none; }
+.logo__img { width: 44px; height: 44px; flex: none; object-fit: cover; }
 .logo__sky { font-weight: 300; }
 .nav { display: flex; gap: 28px; }
 .nav__link { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 4px 0; border-bottom: 2px solid transparent; }
@@ -250,3 +250,13 @@ main { min-height: 60vh; }
 .lang__btn { background: var(--bg); border: 0; padding: 6px 9px; cursor: pointer; font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; }
 .lang__btn + .lang__btn { border-left: 1px solid var(--fg); }
 .lang__btn:hover, .lang__btn.is-active { background: var(--inv-bg); color: var(--inv-fg); }
+
+/* Hero başlığı ekran yüksekliğine göre küçülür; Shop Now ilk ekranda kalır */
+.hero__title { font-size: clamp(6rem, min(27vw, 32vh), 26rem); }
+
+/* Mobil ve tablette header iki-üç satır olduğu için hero yüksekliği buna göre kısalır */
+@media (max-width: 900px) { .hero { min-height: calc(100vh - 130px); min-height: calc(100svh - 130px); } }
+@media (max-width: 480px) {
+  .hero { min-height: calc(100vh - 170px); min-height: calc(100svh - 170px); }
+  .hero__title { font-size: min(27vw, 14vh); }
+}
