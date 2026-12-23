@@ -124,10 +124,7 @@ const Theme = {
   }
 };
 
-const LOGO_ICON = `<svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-  <rect x=".75" y=".75" width="30.5" height="30.5" fill="#000" stroke="var(--logo-line)" stroke-width="1.5"/>
-  <path d="M6 25 L16 6 L26 25 L20.5 25 L16 16.5 L11.5 25 Z" fill="#c8ff00"/>
-  <rect x="6" y="27" width="20" height="2" fill="#fff"/></svg>`;
+const LOGO_ICON = `<img class="logo__img" src="./img/logo.jpg" alt="SkyGuideline" width="44" height="44">`;
 const logoHTML = () => `<a class="logo" href="./index.html" aria-label="${t("logo.aria")}">${LOGO_ICON}<span class="logo__word"><span class="logo__sky">Sky</span>Guideline</span></a>`;
 
 /* ---------- 4) Header & Footer (tüm sayfalarda ortak) ---------- */
